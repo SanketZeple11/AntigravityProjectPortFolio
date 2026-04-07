@@ -1,0 +1,208 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>John Doe - Web Developer</title>
+  <link rel="stylesheet" href="css/style.css">
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+</head>
+<body>
+  <nav>
+    <a href="#home" class="logo">JD.</a>
+    <ul class="nav-links" id="nav-links">
+      <li><a href="#home">Home</a></li>
+      <li><a href="#about">About</a></li>
+      <li><a href="#projects">Projects</a></li>
+      <li><a href="#resume">Resume</a></li>
+      <li><a href="#jobs">Jobs</a></li>
+      <li><a href="#contact">Contact</a></li>
+    </ul>
+    <div class="mobile-icon" id="mobile-icon">
+      <i class="fas fa-bars"></i>
+    </div>
+  </nav>
+
+  <main>
+    <section id="home" class="hero parallax" style="background-image: linear-gradient(rgba(18,18,18,0.7), rgba(18,18,18,1)), url('images/hero.jpg');">
+      <div class="reveal fade-up">
+        <h1>Hi, I'm <span style="color: var(--accent-color)">John Doe</span></h1>
+        <p style="font-size: 1.2rem; margin-bottom: 2rem;">A passionate Web Developer specializing in building modern web applications.</p>
+        <div>
+          <a href="#projects" class="btn">View My Work</a>
+          <a href="#contact" class="btn btn-outline" style="margin-left: 1rem;">Get In Touch</a>
+        </div>
+      </div>
+    </section>
+
+    <section id="about" class="section-padding">
+      <h2 class="reveal fade-up" style="text-align: center; margin-bottom: 3rem;">About Me</h2>
+      <div class="grid-2 reveal fade-up" style="align-items: center;">
+        <div style="text-align: center;">
+          <img src="images/profile.jpg" alt="Profile Picture" style="width: 300px; height: 300px; object-fit: cover; border-radius: 50%; border: 4px solid var(--accent-color); box-shadow: 0 10px 20px rgba(0,0,0,0.5);">
+        </div>
+        <div>
+          <h3>My Background</h3>
+          <p>I'm a dedicated web developer with a passion for designing scalable, high-performance applications. I enjoy turning complex problems into beautiful and intuitive interface designs.</p>
+          <br>
+          <p>When I'm not coding, you can find me exploring new technologies or contributing to open-source.</p>
+          <h3 style="margin-top: 2rem;">Skills</h3>
+          <ul style="list-style-position: inside; line-height: 2; margin-top: 1rem;">
+            <li>HTML5 / CSS3 / JavaScript (ES6+)</li>
+            <li>React / Vue.js / Node.js</li>
+            <li>Responsive UI/UX Design</li>
+            <li>Git & Version Control</li>
+            <li>RESTful APIs & GraphQL</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <section id="projects" class="section-padding" style="background-color: var(--nav-bg);">
+      <h2 class="reveal fade-up">My Projects</h2>
+      <div class="grid-3 reveal fade-up" style="margin-top: 2rem;">
+        
+        <div class="card">
+          <img src="images/project1.jpg" alt="E-commerce Dashboard" class="card-img">
+          <div class="card-content">
+            <h3>E-Commerce Platform</h3>
+            <p>A full-stack e-commerce dashboard with modern analytics, user management, and seamless payments.</p>
+            <br>
+            <a href="#" class="btn btn-outline" style="padding: 0.5rem 1rem;">View Code</a>
+          </div>
+        </div>
+
+        <div class="card">
+          <img src="images/project2.jpg" alt="Task Management" class="card-img">
+          <div class="card-content">
+            <h3>Task Management App</h3>
+            <p>Minimalist task tracker featuring drag-and-drop, real-time sync, and team collaboration tools.</p>
+            <br>
+            <a href="#" class="btn btn-outline" style="padding: 0.5rem 1rem;">View Code</a>
+          </div>
+        </div>
+
+        <div class="card">
+          <img src="images/project3.jpg" alt="API Dashboard" class="card-img">
+          <div class="card-content">
+            <h3>API Dashboard</h3>
+            <p>Data visualization platform processing thousands of requests with real-time charting interfaces.</p>
+            <br>
+            <a href="#" class="btn btn-outline" style="padding: 0.5rem 1rem;">View Code</a>
+          </div>
+        </div>
+
+      </div>
+    </section>
+
+    <section id="resume" class="section-padding parallax" style="background-image: linear-gradient(rgba(18,18,18,0.95), rgba(18,18,18,0.95)), url('images/hero.jpg');">
+      <div class="reveal fade-up">
+        <div style="display: flex; justify-content: space-between; align-items: center; margin-bottom: 2rem;">
+          <h2>Experience & Education</h2>
+          <a href="#" class="btn"><i class="fas fa-download"></i> Download Resume</a>
+        </div>
+        
+        <div class="grid-2">
+          <div>
+            <h3>Work Experience</h3>
+            <div style="margin-top: 1.5rem; border-left: 2px solid var(--accent-color); padding-left: 1rem;">
+              <div style="margin-bottom: 1.5rem;">
+                <h4>Senior Web Developer</h4>
+                <span style="color: #888;">Tech Corp | 2023 - Present</span>
+                <p style="margin-top: 0.5rem;">Architected scalable micro-frontends and improved core web vitals by 40%.</p>
+              </div>
+              <div>
+                <h4>Frontend Developer</h4>
+                <span style="color: #888;">Design Studio | 2020 - 2023</span>
+                <p style="margin-top: 0.5rem;">Focused on responsive design, modern frameworks, and user experience.</p>
+              </div>
+            </div>
+          </div>
+
+          <div>
+            <h3>Education</h3>
+            <div style="margin-top: 1.5rem; border-left: 2px solid var(--accent-color); padding-left: 1rem;">
+              <div style="margin-bottom: 1.5rem;">
+                <h4>B.S. Computer Science</h4>
+                <span style="color: #888;">University of Technology | 2016 - 2020</span>
+                <p style="margin-top: 0.5rem;">Dean's List, Lead Organizer for HackTheWeb Hackathon.</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="jobs" class="section-padding">
+      <h2 class="reveal fade-up">Available Positions</h2>
+      <div class="grid-3 reveal fade-up" style="margin-top: 2rem;">
+        
+        <div class="card">
+          <div class="card-content">
+            <h3>Frontend Developer</h3>
+            <p style="color: #888; font-size: 0.9rem; margin-bottom: 1rem;">Full-time • Remote</p>
+            <p>Join our team to build accessible, lightning-fast UI components using React and Vue.</p>
+            <br>
+            <a href="#" class="btn btn-outline" style="padding: 0.5rem 1rem;">Apply Now</a>
+          </div>
+        </div>
+
+        <div class="card">
+          <div class="card-content">
+            <h3>Backend Engineer</h3>
+            <p style="color: #888; font-size: 0.9rem; margin-bottom: 1rem;">Full-time • New York, NY</p>
+            <p>Focus on Node.js/Python microservices, scalable architecture, and relational databases.</p>
+            <br>
+            <a href="#" class="btn btn-outline" style="padding: 0.5rem 1rem;">Apply Now</a>
+          </div>
+        </div>
+
+        <div class="card">
+          <div class="card-content">
+            <h3>UI/UX Designer</h3>
+            <p style="color: #888; font-size: 0.9rem; margin-bottom: 1rem;">Contract • Remote</p>
+            <p>Design mockups, user research, wireframing, and interactive prototypes for new features.</p>
+            <br>
+            <a href="#" class="btn btn-outline" style="padding: 0.5rem 1rem;">Apply Now</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="contact" class="section-padding" style="background-color: var(--nav-bg);">
+      <h2 class="reveal fade-up">Get In Touch</h2>
+      <p class="reveal fade-up" style="margin-bottom: 2rem;">Interested in collaborating or have a proposition? Let's talk.</p>
+      
+      <div class="grid-2 reveal fade-up">
+        <form action="#" method="POST">
+          <input type="text" placeholder="Your Name" required>
+          <input type="email" placeholder="Your Email" required>
+          <textarea rows="5" placeholder="Your Message" required></textarea>
+          <button type="submit" class="btn">Send Message</button>
+        </form>
+
+        <div style="padding: 2rem; background-color: var(--card-bg); border-radius: 8px;">
+          <h3>Contact Information</h3>
+          <ul style="list-style: none; margin-top: 1.5rem; line-height: 2;">
+            <li><i class="fas fa-envelope" style="color: var(--accent-color); width: 25px;"></i> hello@johndoe.com</li>
+            <li><i class="fas fa-phone" style="color: var(--accent-color); width: 25px;"></i> +1 (555) 123-4567</li>
+            <li><i class="fas fa-map-marker-alt" style="color: var(--accent-color); width: 25px;"></i> San Francisco, CA</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="social-links">
+      <a href="#"><i class="fab fa-github"></i></a>
+      <a href="#"><i class="fab fa-linkedin"></i></a>
+      <a href="#"><i class="fab fa-twitter"></i></a>
+    </div>
+    <p>&copy; 2026 John Doe. All rights reserved.</p>
+  </footer>
+
+  <script src="js/script.js"></script>
+</body>
+</html>
